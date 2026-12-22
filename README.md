@@ -6,24 +6,24 @@
 
 <!-- theme:badges -->
 <p align="center">
-  <a href="https://dreamr-design.github.io/dreamr-web/websites/sublevel/preview"><img src="https://img.shields.io/badge/demo-live-ff5a3c" alt="demo: live"></a>
+  <a href="https://dreamrdesign.com/websites/sublevel/preview"><img src="https://img.shields.io/badge/demo-live-ff5a3c" alt="demo: live"></a>
   <a href="https://github.com/dreamr-design/sublevel-solidstart"><img src="https://img.shields.io/badge/format-SolidStart-ff5a3c" alt="format: SolidStart"></a>
   <img src="https://img.shields.io/badge/version-0.1.0-ff5a3c" alt="version: 0.1.0">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-free-ff5a3c" alt="license: free"></a>
-  <a href="https://dreamr-design.github.io/dreamr-web"><img src="https://img.shields.io/badge/more%20themes-Dreamr-ff5a3c" alt="more themes: Dreamr"></a>
+  <a href="https://dreamrdesign.com"><img src="https://img.shields.io/badge/more%20themes-Dreamr-ff5a3c" alt="more themes: Dreamr"></a>
 </p>
 <!-- /theme:badges -->
 
 Sublevel Audio, a fictional label and collective of 26 club producers and DJs (Rotterdam and Montréal, since a 2016 basement Thursday night), selling royalty-free sample packs on a credits subscription (Starter, Producer, Label), a Booth tier of DJ tools (BPM and key finder, Camelot wheel, stem splitter, DJ edits and transitions), and single packs outright. The site is a black club room lit by one ember light and an indigo haze, with CSS-only record sleeves as its only imagery and previews that play like a deck.
 
-Live demo: https://dreamr-design.github.io/dreamr-web/websites/sublevel/preview
+Live demo: https://dreamrdesign.com/websites/sublevel/preview
 
 Source repo: https://github.com/dreamr-design/sublevel-solidstart
 
 <!-- theme:callout -->
 
 > [!NOTE]
-> This theme is free to use on any site, personal or commercial. The "Free theme by Dreamr" credit in the footer stays; to remove it, get a [credit-removal license](https://dreamr-design.github.io/dreamr-web/license).
+> This theme is free to use on any site, personal or commercial. The "Free theme by Dreamr" credit in the footer stays; to remove it, get a [credit-removal license](https://dreamrdesign.com/license).
 
 <!-- /theme:callout -->
 
@@ -63,7 +63,7 @@ To deploy, connect the repo to Netlify: the included `netlify.toml` runs that sa
 - `/contact/` Contact · Sublevel Audio
 - `/blog/` Blog · Sublevel Audio
 
-The pages show the email address support@dreamr.design: replace it with your own.
+The pages show the email address support@dreamrdesign.com: replace it with your own.
 
 ## Settings
 
@@ -94,4 +94,4 @@ The `free` license: use it on any site and keep the footer credit. See `LICENSE.
 
 ---
 
-A free theme by [Dreamr](https://dreamr-design.github.io/dreamr-web). More themes: https://dreamr-design.github.io/dreamr-web
+A free theme by [Dreamr](https://dreamrdesign.com). More themes: https://dreamrdesign.com

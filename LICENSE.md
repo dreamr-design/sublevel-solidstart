@@ -1,6 +1,6 @@
 # Sublevel Audio theme license
 
-Copyright (c) 2026 Dreamr (https://dreamr-design.github.io/dreamr-web).
+Copyright (c) 2026 Dreamr (https://dreamrdesign.com).
 
 This theme is free to use on any site.
 
@@ -11,7 +11,7 @@ You may:
 
 You must:
 
-- Keep the "Free theme by Dreamr" credit link in the footer, visible on every page. Removing it needs a credit-removal license: https://dreamr-design.github.io/dreamr-web/license.
+- Keep the "Free theme by Dreamr" credit link in the footer, visible on every page. Removing it needs a credit-removal license: https://dreamrdesign.com/license.
 
 You may not:
 

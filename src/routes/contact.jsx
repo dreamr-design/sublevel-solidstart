@@ -60,7 +60,7 @@ export default function Page() {
             <dl class="rooms">
               <div><dt>Rotterdam</dt><dd>Maashaven Zuidzijde 14, basement. Studio hours 10:00 to 19:00 CET.</dd></div>
               <div><dt>Montréal</dt><dd>5445 avenue de Gaspé, studio 302. Studio hours 10:00 to 19:00 ET.</dd></div>
-              <div><dt>Email</dt><dd><a href="mailto:support@dreamr.design">support@dreamr.design</a></dd></div>
+              <div><dt>Email</dt><dd><a href="mailto:support@dreamrdesign.com">support@dreamrdesign.com</a></dd></div>
               <div><dt>Replies</dt><dd>Within a day, usually within the hour.</dd></div>
             </dl>
           </div>
