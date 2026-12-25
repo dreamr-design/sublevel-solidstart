@@ -446,7 +446,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 
 /* Theme credit: the footer line naming the brand */
-.theme-credit { font-size: 0.8125rem; opacity: 0.8; text-align: center; padding: 0.75rem 1rem 1.25rem; }
+.theme-credit { margin: 0; font-size: 0.8125rem; opacity: 0.8; text-align: center; padding: 0.75rem 1rem 1.25rem; }
 .theme-credit a { color: inherit; text-decoration: underline; }
 
 /* Slapform honeypot: off screen, never for people */

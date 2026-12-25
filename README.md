@@ -82,7 +82,7 @@ Set `slapform_form_id` and every form on the site (contact) delivers to your inb
 
 ## Design DNA
 
-[DESIGN.md](DESIGN.md) describes the palette, type, spacing and signature moves so a designer or an AI assistant can extend the site in the same voice.
+[DESIGN.md](DESIGN.md) describes the palette, type, spacing and signature moves so a designer or an AI assistant can extend the site in the same voice. An AI agent that reads `AGENTS.md` finds `DESIGN.md` by itself.
 
 ## Fonts
 
